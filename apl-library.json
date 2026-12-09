@@ -1,20 +1,20 @@
 {
-  "name": "featuregraph_cli",
-  "package": "featuregraph-cli",
-  "version": "1.0.0",
-  "title": "مكتبة featuregraph_cli — مكتبة featuregraph للغة APL للغة APL",
-  "description": "مكتبة featuregraph للغة APL. كلمات عربية للغة APL تلف حزمة featuregraph.",
-  "entry": "featuregraph_cli_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "featuregraph-cli"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "featuregraph_cli"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-featuregraph_cli"
+ "name": "featuregraph_cli",
+ "package": "featuregraph-cli",
+ "version": "1.0.0",
+ "title": "مكتبة featuregraph_cli للغة APL",
+ "description": "مكتبة featuregraph للغة APL. كلمات عربية للغة APL تلف حزمة featuregraph.",
+ "entry": "featuregraph_cli_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "featuregraph-cli"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "featuregraph_cli"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-featuregraph_cli"
 }
